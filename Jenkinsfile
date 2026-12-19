@@ -13,7 +13,7 @@ pipeline {
         AWS_REGION = 'ca-central-1'
         CLUSTER    = 'practice-eks'
         APP_NAME   = 'java-maven-app'
-        GIT_REPO   = 'igho-john/java-maven-app-eks'   // change to your GitHub repo
+        GIT_REPO   = 'igho-john/java-maven-app-complete-pipeline-ecr-eks'   // change to your GitHub repo
     }
     stages {
         stage('increment version') {
