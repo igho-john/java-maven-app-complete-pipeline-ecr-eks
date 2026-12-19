@@ -1,3 +1,4 @@
+![Architecture](architecture.png)
 # Java Maven App: Jenkins CI/CD to Amazon ECR and EKS
 
 A Jenkins pipeline that builds a Java (Spring Boot) app with Maven, packages it as a Docker image, pushes the image to Amazon ECR, and deploys it to an Amazon EKS cluster. Jenkins then commits the version bump back to this repo.
